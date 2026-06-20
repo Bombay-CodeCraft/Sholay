@@ -44,7 +44,7 @@ const ALL_QUESTIONS = [
     options: ["Rahim Chacha", "Jai", "Veeru", "Thakur"],
   },
   {
-    dialogue: "Loha lohe\nko kaata hai.",
+    dialogue: "Loha lohe\nko katata hai.",
     options: ["Thakur", "Jai", "Gabbar Singh", "Veeru"],
   },
   {
@@ -71,6 +71,124 @@ const ALL_QUESTIONS = [
   {
     dialogue: "Bahut yaarana lagta hai,\nsardar humse.",
     options: ["Gabbar Singh", "Jai", "Veeru", "Thakur"],
+  },
+  // ── Veeru ──────────────────────────────────────
+  {
+    dialogue: "Main abhi is paani ki\ntaaki se kood jaoonga!",
+    options: ["Veeru", "Jai", "Thakur", "Ramlal"],
+  },
+  {
+    dialogue: "Jab tak baithne ko na kaho,\nhum nahi baithenge.",
+    options: ["Veeru", "Jai", "Basanti", "Thakur"],
+  },
+  {
+    dialogue: "Basanti! Apna muh\nbandh rakh!",
+    options: ["Veeru", "Jai", "Thakur", "Gabbar Singh"],
+  },
+
+  // ── Jai ────────────────────────────────────────
+  {
+    dialogue: "Yaar, sun. Ek kaam karte hain.\nToss karte hain.",
+    options: ["Jai", "Veeru", "Thakur", "Basanti"],
+  },
+  {
+    dialogue: "Kya tum hamesha\nyahan akele rehti ho?",
+    options: ["Jai", "Veeru", "Thakur", "Ramlal"],
+  },
+  {
+    dialogue: "Veeru, yeh nahi hoga.\nIse chhod do ab.",
+    options: ["Jai", "Veeru", "Thakur", "Gabbar Singh"],
+  },
+
+  // ── Thakur ─────────────────────────────────────
+  {
+    dialogue: "Main unhe apne haathon\nse maarna chahta tha.",
+    options: ["Thakur", "Jai", "Veeru", "Ramlal"],
+  },
+  {
+    dialogue: "Tumhara kaam sirf\nGabbar ko pakad ke laana hai.",
+    options: ["Thakur", "Ramlal", "Jai", "Rahim Chacha"],
+  },
+
+  // ── Samba ──────────────────────────────────────
+  {
+    dialogue: "Sardar!\nTeen the.",
+    options: ["Samba", "Kaalia", "Jai", "Veeru"],
+  },
+  {
+    dialogue: "Sardar, woh log toh\nbahut khatarnak lagte hain!",
+    options: ["Samba", "Kaalia", "Jai", "Ramlal"],
+  },
+
+  // ── Basanti ────────────────────────────────────
+  {
+    dialogue: "Arey O Dhanno! Lagti hai\ntujhe bhi unse pyaar!",
+    options: ["Basanti", "Radha", "Mausi", "Jai"],
+  },
+
+  // ── Kaalia ─────────────────────────────────────
+  {
+    dialogue: "Sardar, unhe chhod do.\nWoh bahut taaqatwar hain.",
+    options: ["Kaalia", "Samba", "Veeru", "Ramlal"],
+  },
+  // ── Samba ──────────────────────────────────────
+  {
+    dialogue: "Sardar!\nPachaas hazaar!",
+    options: ["Samba", "Kaalia", "Veeru", "Jai"],
+  },
+
+  // ── Jai ────────────────────────────────────────
+  {
+    dialogue: "Kya tum roz\nyahan diya jalati ho?",
+    options: ["Jai", "Veeru", "Thakur", "Ramlal"],
+  },
+  {
+    dialogue: "Veeru, yeh toh\nhona hi tha.",
+    options: ["Jai", "Veeru", "Thakur", "Basanti"],
+  },
+
+  // ── Veeru ──────────────────────────────────────
+  {
+    dialogue: "Ek baar mera dil\nkaha aur main maan gaya.",
+    options: ["Veeru", "Jai", "Thakur", "Gabbar Singh"],
+  },
+  {
+    dialogue: "Are yaar! Itna\nbhi mat rona!",
+    options: ["Veeru", "Jai", "Basanti", "Samba"],
+  },
+
+  // ── Thakur ─────────────────────────────────────
+  {
+    dialogue: "Gabbar ne mere\nparivar ko barbad kar diya.",
+    options: ["Thakur", "Jai", "Ramlal", "Rahim Chacha"],
+  },
+
+  // ── Basanti ────────────────────────────────────
+  {
+    dialogue: "Arre main toh bas\nyahi kehna chahti thi!",
+    options: ["Basanti", "Radha", "Mausi", "Jai"],
+  },
+  {
+    dialogue: "Dhanno, aaj toh\nhum bach gaye!",
+    options: ["Basanti", "Radha", "Mausi", "Veeru"],
+  },
+
+  // ── Radha ──────────────────────────────────────
+  {
+    dialogue: "Nahin... aap yahan\nnahi ruk sakte.",
+    options: ["Radha", "Basanti", "Mausi", "Jai"],
+  },
+
+  // ── Mausi ──────────────────────────────────────
+  {
+    dialogue: "Shaadi pakki! Kal se\ntayyari shuru hogi!",
+    options: ["Mausi", "Radha", "Basanti", "Thakur"],
+  },
+
+  // ── Kaalia ─────────────────────────────────────
+  {
+    dialogue: "Sardar, woh dono toh\nbahut shaatir nikle!",
+    options: ["Kaalia", "Samba", "Jai", "Ramlal"],
   },
 ];
 
