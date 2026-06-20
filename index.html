@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Sholay Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="top-bar"></div>
+
+      <!-- ════════════ DEDICATION SCREEN ════════════ -->
+      <section id="screen-dedication" class="screen active">
+        <div class="ded-inner">
+          <p class="ded-from">From your kid, with love 🎬</p>
+          <h1 class="ded-title">Happy Father's<br />Day, Baba!</h1>
+          <div class="rule"></div>
+          <p class="ded-body">
+            We have watched Sholay so many times<br />
+            that I now know almost every dialogue by heart.<br /><br />
+            So here's a little quiz — just for you.<br />
+            Let's see if you remember them too. 😄
+          </p>
+          <button id="btn-lets-go" class="primary-btn">Let's Play!!</button>
+          <p class="footer-tag">Jai Ho, Baba &nbsp;|&nbsp; Sholay (1975)</p>
+        </div>
+      </section>
+
+      <!-- ════════════ WELCOME SCREEN ════════════ -->
+      <section id="screen-welcome" class="screen">
+        <h1 class="title">Sholay Quiz</h1>
+        <p class="subtitle">Happy Father's Day, Baba!</p>
+        <div class="rule"></div>
+        <p class="hint">10 dialogues. Who said it?</p>
+        <p class="hint">Tap an answer to play.</p>
+        <p class="diff-label">Choose difficulty</p>
+        <div class="diff-row">
+          <button class="diff-btn active" data-diff="hard">Hard Mode 😈</button>
+          <button class="diff-btn" data-diff="easy">Easy Mode 😊</button>
+        </div>
+        <button id="btn-start" class="primary-btn">Start the Quiz</button>
+        <p class="footer-tag">Jai Ho, Baba &nbsp;|&nbsp; Sholay (1975)</p>
+      </section>
+
+      <!-- ════════════ QUIZ SCREEN ════════════ -->
+      <section id="screen-quiz" class="screen">
+        <div class="quiz-header">
+          <span id="q-counter" class="q-counter">Question 1 / 10</span>
+          <div class="progress-track">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="dialogue-card">
+          <span class="quote-mark">&ldquo;</span>
+          <p id="dialogue-text" class="dialogue-text"></p>
+        </div>
+
+        <p class="who-said">Who said this?</p>
+        <div id="streak-badge" class="streak-badge"></div>
+
+        <div id="options" class="options-grid">
+          <button class="option-btn" data-idx="0">
+            <span class="option-key">A</span>
+            <span class="option-label"></span>
+          </button>
+          <button class="option-btn" data-idx="1">
+            <span class="option-key">B</span>
+            <span class="option-label"></span>
+          </button>
+          <button class="option-btn" data-idx="2">
+            <span class="option-key">C</span>
+            <span class="option-label"></span>
+          </button>
+          <button class="option-btn" data-idx="3">
+            <span class="option-key">D</span>
+            <span class="option-label"></span>
+          </button>
+        </div>
+
+        <div id="feedback" class="feedback">
+          <p id="feedback-text" class="feedback-text"></p>
+          <button id="btn-next" class="next-btn">Next question</button>
+        </div>
+      </section>
+
+      <!-- ════════════ RESULT SCREEN ════════════ -->
+      <section id="screen-result" class="screen">
+        <canvas id="confetti-canvas" class="confetti-canvas"></canvas>
+        <h1 class="title result-title">Happy Father's Day, Baba!</h1>
+
+        <div class="score-card">
+          <p class="score-label">Your score</p>
+          <p id="score-value" class="score-value">0 / 10</p>
+        </div>
+        <p id="best-score" class="best-score"></p>
+
+        <h2 id="verdict" class="verdict"></h2>
+        <p id="verdict-sub" class="verdict-sub"></p>
+
+        <div class="rule narrow"></div>
+
+        <p class="dedication">
+          With love, from your kid who also<br />
+          knows every Sholay dialogue because of you.
+        </p>
+
+        <div class="result-actions">
+          <button id="btn-replay" class="primary-btn">Play again</button>
+          <button id="btn-review" class="secondary-btn">Review Answers</button>
+        </div>
+
+        <p class="footer-tag">
+          Yeh dosti hum nahi todenge &nbsp;|&nbsp; Sholay (1975)
+        </p>
+      </section>
+
+      <!-- ════════════ REVIEW SCREEN ════════════ -->
+      <section id="screen-review" class="screen review-screen">
+        <h2 class="title" style="font-size: 22px; margin-bottom: 4px">
+          Answer Review
+        </h2>
+        <p class="hint" style="margin-bottom: 16px">
+          Your picks vs the correct ones
+        </p>
+        <div id="review-list" class="review-list"></div>
+        <button id="btn-review-back" class="primary-btn">Play Again</button>
+        <p class="footer-tag">Jai Ho, Baba &nbsp;|&nbsp; Sholay (1975)</p>
+      </section>
+
+      <div class="bottom-bar"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
